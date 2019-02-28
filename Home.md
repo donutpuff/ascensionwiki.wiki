@@ -1,4 +1,4 @@
-### Welcome to the ascension-pvp wiki!
+# Welcome to the ascension-pvp wiki!
 
 Here you can find all of items obtainable by killing mobs, so you can up your game!
 
