@@ -2,4 +2,5 @@ Artifact of the Protector - Gained from killing the Protector, Found in Sanctuar
 
 Arachnid Brain - Gained from Killing the Arachnid
 
-Artifact of the
+Artifact of the Resting - Gained from Killing the Crypt boss. 
+
